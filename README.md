@@ -1,6 +1,6 @@
 ## Olá, sou o Anthony Xavier
 
-- Estudando **React** e **Java**
+- Estudando **Android** e **Java**
 - Tenho experiência com **Hibernate**, **JPA**, **SQL** e **Java 17**
   
 [![Anthony's GitHub stats](https://github-readme-stats.vercel.app/api?username=Anthony-Xavier&show_icons=true&theme=dracula)](https://github.com/anuraghazra/github-readme-stats)
