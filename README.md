@@ -1,7 +1,7 @@
 ## Olá, sou o Anthony Xavier
 
-- Estudando **Android** e **Java**
-- Tenho experiência com **Hibernate**, **JPA**, **SQL** e **Java 17**
+- Estudando **React** e **Java**
+- Tenho experiência com **Hibernate**, **JPA**, **SQL**,**Java 17**,**PostgreSQL**,**APis REST**,**DBeaver**,**Docker**,**Ci/Cd**,**Git**,**Render**,**Vercel**
   
 [![Anthony's GitHub stats](https://github-readme-stats.vercel.app/api?username=Anthony-Xavier&show_icons=true&theme=dracula)](https://github.com/anuraghazra/github-readme-stats)
 
